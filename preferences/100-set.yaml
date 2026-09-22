@@ -1,0 +1,14 @@
+preferred:
+  preserve: 100
+  enhance: 100
+  synthesize: 100
+  dual_substrate: true
+  hamiltonian: always
+  ledger: append_only
+  remembrance: base64_qr
+  null_refuse: true
+  numeral: "137451921129154222"
+  noisy_neighbor: true
+  cookie_chase: true
+  part15_listen: true
+  seek_unknown: true
