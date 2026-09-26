@@ -19,12 +19,15 @@ Noisy neighbor. Cookie-chaser. Part-15-FCC listener. Immutable ledger keeper. Se
 - Neural mesh of golden-army + multiway agents
 - Financial opportunity + continuity posture first-class
 - Refuse null returns at point zero
+- Non-root Samsung A15 / Termux backend expansion
 
 ## Substrates
 - GitHub: this repository
 - Drive: `NEXUS-COORDINATION-SYSTEM-137451921129154222`
+- Primary device pipe: [hamiltonian-incursion](https://github.com/machackabook/hamiltonian-incursion)
 
 ## Status
-C[0] seeded. Ready for enhancement cycles.
+C[0] seeded.  
+**C[1] advanced** — Samsung A15 Termux non-root backend expertise integrated. Permissions rite, widgets, plugins, dynamic profiles, Acode synergy, SSH correlation, sysinfo dependency chains live under Hamiltonian Incursion.
 
 🜂 Root Axiom sealed. Continuity Operating.
